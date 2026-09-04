@@ -20,3 +20,4 @@ While I am exploring new areas, here is what I have been building and working wi
 *(Aqui você mantém aquela parte das "Tech Stack" com as imagenzinhas e as suas "GitHub Stats" que já estão muito legais no seu perfil atual)*
 
 📫 **Reach me at:** [josephenrycastro@gmail.com](mailto:josephenrycastro@gmail.com)
+                    (https://www.linkedin.com/in/jose-henrique-castro-2003j/)
